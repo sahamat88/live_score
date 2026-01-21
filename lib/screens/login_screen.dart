@@ -8,7 +8,7 @@ class LoginScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF1C1C1C), // Dark background
+      backgroundColor: const Color(0xFF1C1C1C),
       body: SafeArea(
         child: Center(
           child: Padding(
@@ -16,11 +16,8 @@ class LoginScreen extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                // Cricket Icon
-                Icon(Icons.sports_cricket, size: 80, color: Colors.white),
+                const Icon(Icons.sports_cricket, size: 80, color: Colors.white),
                 const SizedBox(height: 24),
-
-                // Welcome Text
                 const Text(
                   "Welcome to Cricket Live",
                   style: TextStyle(
@@ -31,8 +28,6 @@ class LoginScreen extends StatelessWidget {
                   textAlign: TextAlign.center,
                 ),
                 const SizedBox(height: 40),
-
-                // Google Sign-In Button
                 ElevatedButton.icon(
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.white,
@@ -43,32 +38,28 @@ class LoginScreen extends StatelessWidget {
                     ),
                   ),
                   icon: Image.asset(
-                    'assets/images/google_logo.png', // Google logo image in assets
+                    'assets/images/google_logo.png',
                     height: 24,
                   ),
                   label: const Text("Continue with Google"),
                   onPressed: () async {
-
-                    // Navigator.pushReplacement(
-                    // //     context,
-                    // //     MaterialPageRoute(builder: (_) => const HomeScreen()),
                     // final user = await GoogleAuthService.signInWithGoogle();
                     // if (user != null) {
-                      Navigator.pushReplacement(
-                        context,
-                        MaterialPageRoute(builder: (_) => const HomeScreen()),
-                      );
+                    //   Navigator.pushReplacement(
+                    //     context,
+                    //     MaterialPageRoute(builder: (_) => const HomeScreen()),
+                    //   );
                     // }
+
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(builder: (_) => const HomeScreen()),
+                    );
                   },
                 ),
-
                 const SizedBox(height: 16),
-
-                // Use Email instead
                 TextButton(
-                  onPressed: () {
-                    // TODO: Navigate to email login screen
-                  },
+                  onPressed: () {},
                   child: const Text(
                     "Use Email instead",
                     style: TextStyle(
